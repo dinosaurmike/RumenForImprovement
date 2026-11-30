@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 135" width="210" height="135">
+  <defs>
+    <linearGradient id="cabRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D46A56"/>
+      <stop offset="55%" stop-color="#BA4F3D"/>
+      <stop offset="100%" stop-color="#8E3729"/>
+    </linearGradient>
+    <linearGradient id="woodRack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CE9E6E"/>
+      <stop offset="100%" stop-color="#9A6C42"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="106" cy="116" rx="90" ry="12" fill="#1E2B19" fill-opacity="0.26"/>
+
+  <!-- Heavy Iron Chassis Frame & Rear Exhaust Pipe -->
+  <rect x="18" y="84" width="166" height="11" rx="4" fill="#3B4247" stroke="#382B22" stroke-width="2.8"/>
+  <rect x="10" y="86" width="12" height="6" rx="2" fill="#6E7880" stroke="#382B22" stroke-width="2"/>
+
+  <!-- Timber Stake-Bed Cargo Bay (Left Half) -->
+  <rect x="16" y="48" width="96" height="40" rx="4" fill="url(#woodRack)" stroke="#382B22" stroke-width="3.2"/>
+  <line x1="16" y1="61" x2="112" y2="61" stroke="#382B22" stroke-width="2.6"/>
+  <line x1="16" y1="74" x2="112" y2="74" stroke="#382B22" stroke-width="2.6"/>
+  <rect x="24" y="42" width="8" height="46" rx="2" fill="#8C603A" stroke="#382B22" stroke-width="2.2"/>
+  <rect x="52" y="42" width="8" height="46" rx="2" fill="#8C603A" stroke="#382B22" stroke-width="2.2"/>
+  <rect x="80" y="42" width="8" height="46" rx="2" fill="#8C603A" stroke="#382B22" stroke-width="2.2"/>
+  <rect x="102" y="42" width="8" height="46" rx="2" fill="#8C603A" stroke="#382B22" stroke-width="2.2"/>
+
+  <!-- Chubby 1930s Ghibli Rounded Cab & Nose Hood (Right Half - Totoro Lorry Vibe!) -->
+  <path d="M 112,88 L 112,30 Q 112,20 124,20 L 148,20 Q 158,20 162,34 L 166,52 L 188,55 Q 198,57 198,69 L 198,88 Z" fill="url(#cabRed)" stroke="#382B22" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Cream Vintage Beltline Stripe -->
+  <path d="M 114,62 L 196,65" fill="none" stroke="#F2EAD7" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Cab Window with Cheerful Straw-Hat Farmer Driver Inside! -->
+  <path d="M 120,28 L 146,28 Q 153,28 156,38 L 159,52 L 120,52 Z" fill="#8EB5C4" stroke="#382B22" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Straw Sun-Hat & Friendly Face -->
+  <ellipse cx="138" cy="39" rx="12" ry="4.5" fill="#E6C365" stroke="#382B22" stroke-width="2"/>
+  <path d="M 131,39 Q 138,31 145,39" fill="#E6C365" stroke="#382B22" stroke-width="2"/>
+  <line x1="131" y1="38" x2="145" y2="38" stroke="#C85240" stroke-width="2.2"/>
+  <circle cx="139" cy="44" r="5.5" fill="#F5CBA7" stroke="#382B22" stroke-width="1.8"/>
+  <circle cx="142" cy="43" r="1.2" fill="#382B22"/>
+
+  <!-- Big Cute Frog-Eye Brass Headlight & Chrome Grille on Front Nose -->
+  <rect x="192" y="62" width="7" height="20" rx="3" fill="#E6E0D0" stroke="#382B22" stroke-width="2.2"/>
+  <circle cx="192" cy="55" r="7.5" fill="#D6AE5A" stroke="#382B22" stroke-width="2.5"/>
+  <circle cx="194" cy="55" r="5" fill="#FCF3B0" stroke="#382B22" stroke-width="1.6"/>
+  <rect x="192" y="82" width="12" height="7" rx="3" fill="#E6E0D0" stroke="#382B22" stroke-width="2.2"/>
+
+  <!-- Sweeping Wheel Fenders -->
+  <path d="M 30,92 A 25,25 0 0 1 80,92" fill="none" stroke="#382B22" stroke-width="9" stroke-linecap="round"/>
+  <path d="M 30,92 A 25,25 0 0 1 80,92" fill="none" stroke="#9E3F30" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 138,92 A 25,25 0 0 1 188,92" fill="none" stroke="#382B22" stroke-width="9" stroke-linecap="round"/>
+  <path d="M 138,92 A 25,25 0 0 1 188,92" fill="none" stroke="#9E3F30" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Rear & Front Balloon Tires with Cream Artillery Rims -->
+  <g transform="translate(55, 96)">
+    <circle cx="0" cy="0" r="20" fill="#2E3033" stroke="#382B22" stroke-width="3.2"/>
+    <circle cx="0" cy="0" r="12" fill="#F2EAD7" stroke="#382B22" stroke-width="2.4"/>
+    <circle cx="0" cy="0" r="5.5" fill="#C85A46" stroke="#382B22" stroke-width="2"/>
+  </g>
+  <g transform="translate(163, 96)">
+    <circle cx="0" cy="0" r="20" fill="#2E3033" stroke="#382B22" stroke-width="3.2"/>
+    <circle cx="0" cy="0" r="12" fill="#F2EAD7" stroke="#382B22" stroke-width="2.4"/>
+    <circle cx="0" cy="0" r="5.5" fill="#C85A46" stroke="#382B22" stroke-width="2"/>
+  </g>
+</svg>

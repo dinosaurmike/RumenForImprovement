@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="FieldData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/field_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+field_name = "Village edge"
+next_field_text = "Lead the herd to the Golf course"
+cols = 200
+rows = 140
+grass_height = 617.0
+weed_coverage = 0.08
+dense_coverage = 0.05
+rocks = 8
+trees = 4
+bushes = 18
+river = false
+flowerbeds = 8
+bunkers = 0
+pond = false
+par_minutes = 24.0
+music_track = 1
+arrival_note = "village"
+random_seed = 31

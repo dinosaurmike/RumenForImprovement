@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrade_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "barf_cannon"
+display_name = "Blarf cannon"
+description = "Blarf from even further. Please aim."
+branch = "Belly"
+stat = "barf_range"
+mode = "add"
+amount = 80.0
+base_cost = 1500000.0
+cost_growth = 2.4
+max_level = 2
+requires = PackedStringArray("projectile_barf")
+min_field = 2

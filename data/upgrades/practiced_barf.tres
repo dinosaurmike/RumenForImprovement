@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrade_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "practiced_barf"
+display_name = "Practiced blarf"
+description = "Blarf 25% faster. You get used to it."
+branch = "Belly"
+stat = "barf_time"
+mode = "multiply"
+amount = -0.25
+base_cost = 80.0
+cost_growth = 1.9
+max_level = 4
+requires = PackedStringArray()
+min_field = 0

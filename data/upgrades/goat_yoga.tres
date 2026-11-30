@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrade_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "goat_yoga"
+display_name = "Goat yoga"
+description = "Flexible goats reach more. Eat 10% faster."
+branch = "Instincts"
+stat = "eat_rate"
+mode = "multiply"
+amount = 0.1
+base_cost = 54000.0
+cost_growth = 2.0
+max_level = 5
+requires = PackedStringArray("spread_out")
+min_field = 1

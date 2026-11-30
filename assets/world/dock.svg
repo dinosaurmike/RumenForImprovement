@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 130" width="200" height="130">
+  <defs>
+    <linearGradient id="deckTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D4A675"/>
+      <stop offset="100%" stop-color="#B38252"/>
+    </linearGradient>
+    <linearGradient id="deckFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8F633B"/>
+      <stop offset="100%" stop-color="#664425"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="100" cy="112" rx="92" ry="14" fill="#1E2B19" fill-opacity="0.24"/>
+
+  <!-- Rough-Hewn Stone Masonry Support Piers -->
+  <rect x="20" y="78" width="28" height="32" rx="5" fill="#9E9484" stroke="#382B22" stroke-width="3"/>
+  <rect x="86" y="78" width="28" height="32" rx="5" fill="#8C8273" stroke="#382B22" stroke-width="3"/>
+  <rect x="152" y="78" width="28" height="32" rx="5" fill="#9E9484" stroke="#382B22" stroke-width="3"/>
+
+  <!-- 3D Slanted Timber Platform Deck -->
+  <polygon points="24,42 176,42 192,70 8,70" fill="url(#deckTop)" stroke="#382B22" stroke-width="3.4" stroke-linejoin="round"/>
+  <g stroke="#8C603A" stroke-width="1.8" opacity="0.65">
+    <line x1="50" y1="43" x2="40" y2="69"/>
+    <line x1="76" y1="43" x2="70" y2="69"/>
+    <line x1="100" y1="43" x2="100" y2="69"/>
+    <line x1="124" y1="43" x2="130" y2="69"/>
+    <line x1="150" y1="43" x2="160" y2="69"/>
+  </g>
+
+  <!-- Front Vertical Timber Fascia Beam & Iron Bumpers -->
+  <rect x="8" y="68" width="184" height="16" rx="3" fill="url(#deckFront)" stroke="#382B22" stroke-width="3.4"/>
+  <rect x="30" y="70" width="10" height="14" rx="2" fill="#464E54" stroke="#382B22" stroke-width="2"/>
+  <rect x="95" y="70" width="10" height="14" rx="2" fill="#464E54" stroke="#382B22" stroke-width="2"/>
+  <rect x="160" y="70" width="10" height="14" rx="2" fill="#464E54" stroke="#382B22" stroke-width="2"/>
+
+  <!-- Back Guardrail Posts, Lantern & Wicker Apple Basket (Cozy Ghibli detail!) -->
+  <rect x="24" y="16" width="10" height="30" rx="2" fill="#8F633B" stroke="#382B22" stroke-width="2.6"/>
+  <rect x="166" y="16" width="10" height="30" rx="2" fill="#8F633B" stroke="#382B22" stroke-width="2.6"/>
+  <line x1="29" y1="26" x2="171" y2="26" stroke="#B58456" stroke-width="5" stroke-linecap="round"/>
+  <line x1="29" y1="26" x2="171" y2="26" stroke="#382B22" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Wicker Basket of Red Apples on Left Corner of Dock -->
+  <g transform="translate(36, 46)">
+    <ellipse cx="0" cy="4" rx="11" ry="7" fill="#B88754" stroke="#382B22" stroke-width="2.2"/>
+    <circle cx="-4" cy="0" r="4" fill="#C95242" stroke="#382B22" stroke-width="1.5"/>
+    <circle cx="3" cy="-1" r="4" fill="#D96452" stroke="#382B22" stroke-width="1.5"/>
+    <circle cx="0" cy="2" r="4" fill="#C95242" stroke="#382B22" stroke-width="1.5"/>
+  </g>
+</svg>

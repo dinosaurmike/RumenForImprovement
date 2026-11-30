@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrade_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "mega_herd"
+display_name = "Mega herd"
+description = "Ten new helpers at once."
+branch = "Herd"
+stat = "goat_count"
+mode = "add"
+amount = 10.0
+base_cost = 17000000.0
+cost_growth = 2.0
+max_level = 5
+requires = PackedStringArray("big_herd")
+min_field = 4

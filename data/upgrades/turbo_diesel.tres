@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrade_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "turbo_diesel"
+display_name = "Twin-boiler engine"
+description = "Upgrades the lorry engine and loading hoist (+28% speed)."
+branch = "Troughs"
+stat = "truck_speed"
+mode = "multiply"
+amount = 0.28
+base_cost = 3200.0
+cost_growth = 2.4
+max_level = 5
+requires = PackedStringArray("flatbed_truck")
+min_field = 1

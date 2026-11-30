@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="FieldData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/field_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+field_name = "Backyard patch"
+next_field_text = "Lead the herd to the Old meadow"
+cols = 100
+rows = 70
+grass_height = 1.0
+weed_coverage = 0.0
+dense_coverage = 0.08
+rocks = 0
+trees = 0
+bushes = 0
+river = false
+flowerbeds = 0
+bunkers = 0
+pond = false
+par_minutes = 9.0
+music_track = 0
+arrival_note = "start"
+random_seed = 1

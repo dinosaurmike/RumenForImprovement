@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrade_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "silo_hopper"
+display_name = "Silo hopper"
+description = "Hopper holds 60% more cud before backing up troughs."
+branch = "Troughs"
+stat = "hopper_capacity"
+mode = "multiply"
+amount = 0.6
+base_cost = 180.0
+cost_growth = 2.0
+max_level = 6
+requires = PackedStringArray("deeper_troughs")
+min_field = 0

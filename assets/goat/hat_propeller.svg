@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 44">
+  <!-- Organic 3/4 rainbow propeller cap -->
+  <!-- Teal-blue left panel -->
+  <path d="M 13 29 C 13 18, 21 12, 32 12 L 32 30 C 24 31, 17 31, 13 29 Z" fill="#2A8EB8"/>
+  <!-- Berry-red right panel -->
+  <path d="M 32 12 C 43 12, 51 18, 51 29 C 47 31, 40 31, 32 30 Z" fill="#D4435A"/>
+  <!-- Sunny yellow center-front panel -->
+  <path d="M 24 14 C 27 12, 37 12, 40 14 C 42 19, 42 26, 40 30.5 C 35 31.5, 29 31.5, 24 30.5 C 22 26, 22 19, 24 14 Z" fill="#F5CE45"/>
+  <!-- Soft visor / rim curve -->
+  <path d="M 13 28.5 Q 32 33.5 51 28.5 C 50 31, 42 33.5, 32 33.5 C 22 33.5, 14 31, 13 28.5 Z" fill="#246D8F" opacity="0.45"/>
+  <!-- Propeller hub -->
+  <ellipse cx="32" cy="11.5" rx="3.2" ry="2.2" fill="#3D342E"/>
+  <!-- Organic curved propeller blades -->
+  <path d="M 32 11 C 25 8, 17 6, 13 8.5 C 12 11, 21 13, 31 12 Z" fill="#FBF9F2"/>
+  <path d="M 32 11 C 39 10, 47 11, 51 14 C 50 16.5, 41 15, 33 12 Z" fill="#ECE8DC"/>
+  <circle cx="32" cy="10.5" r="1.7" fill="#54483F"/>
+</svg>

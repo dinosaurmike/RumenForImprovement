@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrade_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "third_stomach"
+display_name = "Third stomach"
+description = "Room for twice as much. Still not full."
+branch = "Belly"
+stat = "belly_size"
+mode = "multiply"
+amount = 1.0
+base_cost = 1100000.0
+cost_growth = 2.5
+max_level = 2
+requires = PackedStringArray("second_stomach")
+min_field = 2

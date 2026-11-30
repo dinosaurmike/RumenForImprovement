@@ -1,0 +1,8 @@
+# Godot's cache folder. It is rebuilt automatically, never commit it.
+.godot/
+
+# Compiled web export artifacts
+build/web/
+
+# Large external reference asset packs (~932 MB)
+reference/

@@ -1,0 +1,81 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/goat.gd" id="1_goat"]
+[ext_resource type="Texture2D" path="res://assets/goat/saanen/body.svg" id="2_body"]
+[ext_resource type="Texture2D" path="res://assets/goat/saanen/head.svg" id="3_head"]
+[ext_resource type="Texture2D" path="res://assets/goat/saanen/jaw.svg" id="4_jaw"]
+[ext_resource type="Texture2D" path="res://assets/goat/saanen/blink.svg" id="5_blink"]
+[ext_resource type="Texture2D" path="res://assets/goat/saanen/leg_near.svg" id="6_leg_near"]
+[ext_resource type="Texture2D" path="res://assets/goat/saanen/leg_far.svg" id="7_leg_far"]
+
+[node name="Goat" type="Node2D"]
+script = ExtResource("1_goat")
+
+[node name="Visual" type="Node2D" parent="."]
+scale = Vector2(0.42, 0.42)
+
+[node name="LegFarBack" type="Sprite2D" parent="Visual"]
+position = Vector2(-32, -36)
+texture = ExtResource("7_leg_far")
+centered = false
+offset = Vector2(-8, -6)
+
+[node name="LegFarFront" type="Sprite2D" parent="Visual"]
+position = Vector2(30, -36)
+texture = ExtResource("7_leg_far")
+centered = false
+offset = Vector2(-8, -6)
+
+[node name="LegNearBack" type="Sprite2D" parent="Visual"]
+position = Vector2(-20, -36)
+texture = ExtResource("6_leg_near")
+centered = false
+offset = Vector2(-8, -6)
+
+[node name="LegNearFront" type="Sprite2D" parent="Visual"]
+position = Vector2(42, -36)
+texture = ExtResource("6_leg_near")
+centered = false
+offset = Vector2(-8, -6)
+
+[node name="Body" type="Sprite2D" parent="Visual"]
+texture = ExtResource("2_body")
+centered = false
+offset = Vector2(-100, -158)
+
+[node name="Head" type="Sprite2D" parent="Visual"]
+position = Vector2(44, -64)
+texture = ExtResource("3_head")
+centered = false
+offset = Vector2(-144, -94)
+
+[node name="Jaw" type="Sprite2D" parent="Visual/Head"]
+texture = ExtResource("4_jaw")
+centered = false
+offset = Vector2(-144, -94)
+
+[node name="Blink" type="Sprite2D" parent="Visual/Head"]
+visible = false
+texture = ExtResource("5_blink")
+centered = false
+offset = Vector2(-144, -94)
+
+[node name="Hat" type="Sprite2D" parent="Visual/Head"]
+visible = false
+centered = false
+offset = Vector2(-144, -94)
+
+[node name="Crumbs" type="CPUParticles2D" parent="."]
+position = Vector2(36, -4)
+emitting = false
+amount = 8
+lifetime = 0.6
+local_coords = false
+direction = Vector2(1, -1)
+spread = 50.0
+gravity = Vector2(0, 160)
+initial_velocity_min = 25.0
+initial_velocity_max = 50.0
+scale_amount_min = 2.0
+scale_amount_max = 3.5
+color = Color(0.45, 0.72, 0.3, 1)

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="168" viewBox="0 -8 224 168">
+  <g transform="translate(140 86) scale(1.15) translate(-140 -86)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Far horn -->
+    <path d="M151 44 C145 25 133 17 125 18 C136 27 141 36 143 47 Z" fill="#463E3F" stroke="#2B211B" stroke-width="2.0"/>
+    <!-- Smooth sculpted neck -->
+    <path d="M135 75 C139 61 145 50 151 45 L167 55 C163 68 159 80 154 90 C146 90 138 84 135 75 Z" fill="#F8F5EE" stroke="#2B211B" stroke-width="2.2"/>
+    <path d="M139 81 C146 77 153 73 158 70 L154 89 C147 89 142 85 139 81 Z" fill="#DDD4C5"/>
+    <!-- Near horn with ridges -->
+    <path d="M161 41 C156 20 144 11 136 12 C147 22 151 32 153 44 Z" fill="#584E4F" stroke="#2B211B" stroke-width="2.1"/>
+    <path d="M146 21 Q150 20 152 23 M150 29 Q154 28 156 31" fill="none" stroke="#332B2C" stroke-width="1.3"/>
+    <!-- Smooth curved head & snout -->
+    <path d="M150 47 C156 38 168 34 177 40 C184 45 190 55 194 63 C197 69 195 77 189 82 C183 85 172 85 165 81 C157 77 151 69 149 60 C148 55 148 50 150 47 Z" fill="#F8F5EE" stroke="#2B211B" stroke-width="2.2"/>
+    <!-- Cheek & jaw underside shading -->
+    <path d="M152 67 C160 76 172 80 188 81 C182 85 171 85 164 81 C157 77 153 72 152 67 Z" fill="#DDD4C5"/>
+    <!-- Soft pink muzzle -->
+    <path d="M182 63 C188 60 193 62 195 67 C196 73 193 79 187 82 C182 83 179 79 179 74 C179 69 180 65 182 63 Z" fill="#F2C8B8"/>
+    <!-- Re-stroke head outline cleanly -->
+    <path d="M150 47 C156 38 168 34 177 40 C184 45 190 55 194 63 C197 69 195 77 189 82 C183 85 172 85 165 81 C157 77 151 69 149 60" fill="none" stroke="#2B211B" stroke-width="2.2"/>
+    <!-- Drooping expressive ear with warm inner fold -->
+    <path d="M153 51 C142 47 132 46 128 50 C126 53 132 59 142 61 C147 62 152 61 154 58 Z" fill="#E5DDD0" stroke="#2B211B" stroke-width="2.0"/>
+    <path d="M150 53 C142 51 135 51 133 53 C134 56 141 58 149 58 Z" fill="#EBBFB0"/>
+    <!-- Signature Bored-Eyed Goat: heavy half-closed drooping eyelid, flat horizontal pupil & tired under-eye crease -->
+    <ellipse cx="167" cy="57.0" rx="8.8" ry="6.2" fill="#F7F2E4" stroke="#2B211B" stroke-width="1.9"/>
+    <ellipse cx="167" cy="57.6" rx="7.0" ry="4.6" fill="#E5C158"/>
+    <rect x="161.8" y="56.6" width="10.4" height="3.2" rx="1.1" fill="#1E1815"/>
+    <path d="M158.0 57.2 C158.2 49.6 175.8 49.6 176.0 57.5 Z" fill="#DDD4C5" stroke="#2B211B" stroke-width="1.9"/>
+    <path d="M157.4 57.1 L176.6 57.6" fill="none" stroke="#2B211B" stroke-width="2.2"/>
+    <path d="M160.5 64.2 Q167.0 65.8 173.5 64.0" fill="none" stroke="#A69B8A" stroke-width="1.4"/>
+    <!-- Deadpan nostril & unbothered flat mouth -->
+    <path d="M189.5 68.5 C191 67.5 192.5 68.5 191.5 70.5" fill="none" stroke="#2B211B" stroke-width="1.9"/>
+    <path d="M183.0 76.2 L192.5 75.8" fill="none" stroke="#2B211B" stroke-width="1.8"/>
+  </g>
+</svg>

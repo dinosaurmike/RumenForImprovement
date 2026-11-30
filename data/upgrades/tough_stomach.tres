@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrade_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "tough_stomach"
+display_name = "Tough stomach"
+description = "Goats can finally eat weeds. They pay extra."
+branch = "Weeds"
+stat = "eat_weeds"
+mode = "add"
+amount = 1.0
+base_cost = 90000.0
+cost_growth = 1.0
+max_level = 1
+requires = PackedStringArray("bigger_belly")
+min_field = 1

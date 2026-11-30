@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrade_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "munch_rhythm"
+display_name = "Munch rhythm"
+description = "Your munch streak builds higher."
+branch = "Mouth"
+stat = "streak_max"
+mode = "add"
+amount = 0.1
+base_cost = 90.0
+cost_growth = 2.0
+max_level = 4
+requires = PackedStringArray("nibbling")
+min_field = 0

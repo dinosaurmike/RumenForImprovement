@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 236" width="264" height="236">
+  <defs>
+    <clipPath id="roofL">
+      <path d="M32,48 L64,24 L132,6 L132,54 L64,88 L32,130 Z"/>
+    </clipPath>
+    <clipPath id="roofR">
+      <path d="M132,6 L200,24 L232,48 L232,130 L200,88 L132,54 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Soft Rounded-Corner Right Cast Shadow -->
+  <rect x="204" y="66" width="48" height="170" rx="10" fill="#3D562E" opacity="0.22"/>
+
+  <!-- Finished Back-Slope Gambrel Cap Matching Building Geometry -->
+  <path d="M29,47 L63,21 L132,3 L201,21 L235,47 L232,54 L200,29 L132,11 L64,29 L32,54 Z" fill="#C9603B"/>
+
+  <!-- Left Roof Plane with Vertical-Column Scalloped Shingles -->
+  <path d="M32,48 L64,24 L132,6 L132,54 L64,88 L32,130 Z" fill="#D86E47"/>
+  <g clip-path="url(#roofL)" fill="#DF784F" stroke="#B65432" stroke-width="1.8">
+    <path d="M32,10 h24 v24 a12,10 0 0,1 -24,0 z"/><path d="M32,36 h24 v24 a12,10 0 0,1 -24,0 z"/><path d="M32,62 h24 v24 a12,10 0 0,1 -24,0 z"/><path d="M32,88 h24 v24 a12,10 0 0,1 -24,0 z"/><path d="M32,114 h24 v24 a12,10 0 0,1 -24,0 z"/>
+    <path d="M56,-4 h24 v24 a12,10 0 0,1 -24,0 z"/><path d="M56,22 h24 v24 a12,10 0 0,1 -24,0 z"/><path d="M56,48 h24 v24 a12,10 0 0,1 -24,0 z"/><path d="M56,74 h24 v24 a12,10 0 0,1 -24,0 z"/>
+    <path d="M80,10 h24 v24 a12,10 0 0,1 -24,0 z"/><path d="M80,36 h24 v24 a12,10 0 0,1 -24,0 z"/><path d="M80,62 h24 v24 a12,10 0 0,1 -24,0 z"/>
+    <path d="M104,-4 h24 v24 a12,10 0 0,1 -24,0 z"/><path d="M104,22 h24 v24 a12,10 0 0,1 -24,0 z"/><path d="M104,48 h24 v24 a12,10 0 0,1 -24,0 z"/>
+  </g>
+
+  <!-- Right Roof Plane with Vertical-Column Scalloped Shingles -->
+  <path d="M132,6 L200,24 L232,48 L232,130 L200,88 L132,54 Z" fill="#D56B44"/>
+  <g clip-path="url(#roofR)" fill="#DC744C" stroke="#B45230" stroke-width="1.8">
+    <path d="M136,-4 h24 v24 a12,10 0 0,1 -24,0 z"/><path d="M136,22 h24 v24 a12,10 0 0,1 -24,0 z"/><path d="M136,48 h24 v24 a12,10 0 0,1 -24,0 z"/>
+    <path d="M160,10 h24 v24 a12,10 0 0,1 -24,0 z"/><path d="M160,36 h24 v24 a12,10 0 0,1 -24,0 z"/><path d="M160,62 h24 v24 a12,10 0 0,1 -24,0 z"/>
+    <path d="M184,-4 h24 v24 a12,10 0 0,1 -24,0 z"/><path d="M184,22 h24 v24 a12,10 0 0,1 -24,0 z"/><path d="M184,48 h24 v24 a12,10 0 0,1 -24,0 z"/><path d="M184,74 h24 v24 a12,10 0 0,1 -24,0 z"/>
+    <path d="M208,10 h24 v24 a12,10 0 0,1 -24,0 z"/><path d="M208,36 h24 v24 a12,10 0 0,1 -24,0 z"/><path d="M208,62 h24 v24 a12,10 0 0,1 -24,0 z"/><path d="M208,88 h24 v24 a12,10 0 0,1 -24,0 z"/><path d="M208,114 h24 v24 a12,10 0 0,1 -24,0 z"/>
+  </g>
+
+  <!-- Finished Gambrel Back-Edge Trim & Center Ridge Beam -->
+  <path d="M31,48 L64,24 L132,6 L200,24 L233,48" fill="none" stroke="#E8926A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="127" y="6" width="10" height="48" rx="3" fill="#EAA07A"/>
+
+  <!-- Red Gambrel Barn Front Wall -->
+  <polygon points="38,236 38,130 64,88 132,54 200,88 226,130 226,236" fill="#CE4B43"/>
+  <g fill="#B83E37">
+    <rect x="54" y="104" width="2.5" height="132"/>
+    <rect x="72" y="86" width="2.5" height="150"/>
+    <rect x="90" y="76" width="2.5" height="160"/>
+    <rect x="108" y="66" width="2.5" height="170"/>
+    <rect x="154" y="66" width="2.5" height="170"/>
+    <rect x="172" y="76" width="2.5" height="160"/>
+    <rect x="190" y="86" width="2.5" height="150"/>
+    <rect x="208" y="104" width="2.5" height="132"/>
+  </g>
+  <g fill="#DE5E56">
+    <rect x="56.5" y="104" width="2" height="132"/>
+    <rect x="74.5" y="86" width="2" height="150"/>
+    <rect x="187.5" y="86" width="2" height="150"/>
+    <rect x="205.5" y="104" width="2" height="132"/>
+  </g>
+
+  <!-- Soft Shadow Under Cream Eave Trim -->
+  <path d="M 38,137 L 66,93 L 132,60 L 198,93 L 226,137" fill="none" stroke="#9E312B" stroke-width="7" stroke-linejoin="round" opacity="0.45"/>
+
+  <!-- Thick Cream Gambrel Eave Trim -->
+  <path d="M 28,130 L 62,86 L 132,51 L 202,86 L 236,130" fill="none" stroke="#F4ECD6" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Cream-Framed Square Loft Window -->
+  <rect x="112" y="82" width="40" height="38" rx="3" fill="#F4ECD6"/>
+  <rect x="119" y="89" width="26" height="24" rx="1" fill="#8A6242"/>
+  <rect x="119" y="89" width="26" height="4" fill="#704D32"/>
+
+  <!-- Open Cream-Trimmed Barn Doorway with 3/4 Angled Interior Dirt Floor -->
+  <path d="M 84,236 L 84,164 Q 84,160 88,160 L 176,160 Q 180,160 180,164 L 180,236 Z" fill="#F4ECD6"/>
+  <rect x="93" y="169" width="78" height="67" fill="#8A6242"/>
+  <polygon points="93,236 134,210 171,210 171,236" fill="#D5AC72"/>
+  <polygon points="93,169 171,169 171,210 134,210 93,236" fill="#765136" opacity="0.45"/>
+</svg>

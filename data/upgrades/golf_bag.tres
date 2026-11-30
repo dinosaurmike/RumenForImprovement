@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrade_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "golf_bag"
+display_name = "Golf bag"
+description = "Holds 50% more grass, somehow."
+branch = "Belly"
+stat = "belly_size"
+mode = "multiply"
+amount = 0.5
+base_cost = 60000000.0
+cost_growth = 2.3
+max_level = 3
+requires = PackedStringArray("fifth_stomach")
+min_field = 5

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrade_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "projectile_barf"
+display_name = "Projectile blarf"
+description = "Blarf from further away. Nobody is proud."
+branch = "Belly"
+stat = "barf_range"
+mode = "add"
+amount = 60.0
+base_cost = 36000.0
+cost_growth = 2.2
+max_level = 3
+requires = PackedStringArray("practiced_barf")
+min_field = 1

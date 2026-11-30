@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="FieldData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/field_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+field_name = "Golf course"
+next_field_text = ""
+cols = 240
+rows = 168
+grass_height = 981.0
+weed_coverage = 0.05
+dense_coverage = 0.04
+rocks = 6
+trees = 6
+bushes = 0
+river = false
+flowerbeds = 0
+bunkers = 10
+pond = true
+par_minutes = 30.0
+music_track = 2
+arrival_note = "golf"
+random_seed = 43

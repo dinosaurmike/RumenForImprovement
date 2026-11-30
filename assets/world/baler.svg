@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 190" width="190" height="190">
+  <defs>
+    <linearGradient id="ironFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#62846A"/>
+      <stop offset="100%" stop-color="#43604B"/>
+    </linearGradient>
+    <linearGradient id="ironSide" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#43604B"/>
+      <stop offset="100%" stop-color="#2D4434"/>
+    </linearGradient>
+    <linearGradient id="copperDome" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E08E68"/>
+      <stop offset="55%" stop-color="#BA6846"/>
+      <stop offset="100%" stop-color="#87452B"/>
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EBD086"/>
+      <stop offset="50%" stop-color="#D6AE5A"/>
+      <stop offset="100%" stop-color="#9E782F"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="96" cy="172" rx="76" ry="14" fill="#1E2B19" fill-opacity="0.25"/>
+
+  <!-- Copper Steam Kettle Chimney with Clanking Lid (Left Top - Ghibli Boiler Charm!) -->
+  <rect x="44" y="24" width="16" height="34" rx="3" fill="url(#copperDome)" stroke="#382B22" stroke-width="3"/>
+  <ellipse cx="52" cy="24" rx="12" ry="4.5" fill="url(#brassGrad)" stroke="#382B22" stroke-width="2.8"/>
+
+  <!-- Twin Brass Hydraulic Press Cylinders & Overhead Yoke (Center-Right Top) -->
+  <rect x="76" y="28" width="16" height="30" rx="3" fill="url(#brassGrad)" stroke="#382B22" stroke-width="2.8"/>
+  <rect x="108" y="28" width="16" height="30" rx="3" fill="url(#brassGrad)" stroke="#382B22" stroke-width="2.8"/>
+  <rect x="68" y="18" width="64" height="12" rx="5" fill="url(#copperDome)" stroke="#382B22" stroke-width="3"/>
+
+  <!-- 3D Right Side Iron Housing & Bale Ejection Chute Mouth -->
+  <polygon points="134,54 168,40 168,148 134,164" fill="url(#ironSide)" stroke="#382B22" stroke-width="3.5" stroke-linejoin="round"/>
+  <polygon points="142,98 164,88 164,136 142,146" fill="#231B15" stroke="url(#brassGrad)" stroke-width="2.8" stroke-linejoin="round"/>
+
+  <!-- Main Sunlit Front Eucalyptus-Sage Cast-Iron Press Body -->
+  <rect x="28" y="54" width="106" height="110" rx="10" fill="url(#ironFront)" stroke="#382B22" stroke-width="3.6"/>
+  <!-- Upper Riveted Brass Crown Trim -->
+  <rect x="24" y="48" width="114" height="14" rx="5" fill="url(#brassGrad)" stroke="#382B22" stroke-width="3"/>
+
+  <!-- Central Glass Compression Chamber Window (Aligned with live ram overlay in cud_mill.gd) -->
+  <rect x="64" y="88" width="56" height="44" rx="6" fill="#232B24" stroke="url(#brassGrad)" stroke-width="3.5"/>
+  <rect x="64" y="88" width="56" height="44" rx="6" fill="none" stroke="#382B22" stroke-width="2.4"/>
+
+  <!-- Cozy Glowing Coal Firebox Grate at Bottom Center! -->
+  <rect x="74" y="140" width="36" height="15" rx="4" fill="#2B1B14" stroke="#382B22" stroke-width="2.4"/>
+  <ellipse cx="92" cy="148" rx="13" ry="4.5" fill="#F08A38"/>
+  <ellipse cx="92" cy="148" rx="7" ry="2.5" fill="#FCE07E"/>
+  <line x1="83" y1="141" x2="83" y2="154" stroke="#382B22" stroke-width="2"/>
+  <line x1="92" y1="141" x2="92" y2="154" stroke="#382B22" stroke-width="2"/>
+  <line x1="101" y1="141" x2="101" y2="154" stroke="#382B22" stroke-width="2"/>
+
+  <!-- Heavy 3D Flywheel Mounting Boss on Left (Aligned with live spinning wheel in cud_mill.gd) -->
+  <circle cx="48" cy="116" r="24" fill="#354C3B" stroke="#382B22" stroke-width="3.2"/>
+  <circle cx="48" cy="116" r="8" fill="url(#brassGrad)" stroke="#382B22" stroke-width="2.2"/>
+
+  <!-- Large Brass Bourdon Pressure Gauge Face at Top Center -->
+  <circle cx="97" cy="48" r="15" fill="url(#brassGrad)" stroke="#382B22" stroke-width="3"/>
+  <circle cx="97" cy="48" r="11" fill="#F7F1E1" stroke="#382B22" stroke-width="1.8"/>
+  <path d="M 89,51 A 9,9 0 0 1 105,51" fill="none" stroke="#C85A46" stroke-width="2.5"/>
+</svg>

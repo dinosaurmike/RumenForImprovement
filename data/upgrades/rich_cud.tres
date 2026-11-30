@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrade_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "rich_cud"
+display_name = "Rich cud"
+description = "Every blarf is worth 25% more Cud."
+branch = "Belly"
+stat = "cud_per_grass"
+mode = "multiply"
+amount = 0.25
+base_cost = 300.0
+cost_growth = 2.0
+max_level = 6
+requires = PackedStringArray("bigger_belly")
+min_field = 0

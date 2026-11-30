@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 96">
+  <!-- Grounded chibi 3/4 white goat traced from reference, facing right (legs animated in code) -->
+  <!-- Plump bean body -->
+  <path d="M 28 45 C 27 32, 36 27, 50 28 C 61 29, 69 27, 78 28 C 89 29, 93 38, 90 48 C 87 57, 76 60, 62 59 C 47 59, 32 57, 28 45 Z" fill="#FCFBF7"/>
+  <!-- Soft belly shading -->
+  <path d="M 30 46 C 34 55, 50 58, 66 57 C 76 56, 84 53, 88 47 C 84 56, 72 60, 58 60 C 42 59, 31 55, 30 46 Z" fill="#E6E2D8" opacity="0.65"/>
+
+  <!-- Stubby upturned tail -->
+  <path d="M 29 31 C 25 25, 27 20, 31 20 C 34 21, 35 27, 33 32 Z" fill="#F4F1EA"/>
+
+  <!-- Far ear -->
+  <path d="M 88 34 C 93 32, 96 33, 95 36 C 93 38, 89 38, 87 36 Z" fill="#DCD6CA"/>
+
+  <!-- Spiky chin goatee -->
+  <path d="M 82 51 L 85 60 L 87.5 56 L 90.5 59.5 L 90 51 Z" fill="#C7BFB0"/>
+
+  <!-- Round chibi head -->
+  <path d="M 67 36 C 67 25, 76 21, 86 24 C 93 26, 97 34, 96 43 C 96 49, 91 53, 84 53 C 75 53, 67 47, 67 36 Z" fill="#FFFFFF"/>
+
+  <!-- Muzzle highlight pad -->
+  <ellipse cx="90" cy="47" rx="5.5" ry="4.1" fill="#F9E5DE"/>
+  <!-- Cute nose / smile -->
+  <path d="M 88.5 47.2 Q 90.5 49.0 92.5 47.2" fill="none" stroke="#9B756E" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Far eye -->
+  <circle cx="92.5" cy="39.5" r="2.1" fill="#2E241C"/>
+  <!-- Near eye -->
+  <circle cx="80.5" cy="41.0" r="2.6" fill="#2E241C"/>
+  <circle cx="79.8" cy="40.2" r="0.85" fill="#FFFFFF" opacity="0.9"/>
+
+  <!-- Warm tan-brown horns (like reference white goat) -->
+  <path d="M 82 25 C 80 17, 76 13, 72 12 C 74 16, 76 21, 78 26 Z" fill="#8C7554"/>
+  <path d="M 76 28 C 72 20, 67 16, 62 15 C 65 20, 69 24, 72 30 Z" fill="#A68D6A"/>
+
+  <!-- Near floppy ear -->
+  <path d="M 72 37 C 66 39, 61 43, 62 46 C 64 47, 70 44, 74 40 Z" fill="#DDD8CE"/>
+  <path d="M 72 37 C 67 38, 63 41, 63 44 C 66 44, 71 42, 74 39 Z" fill="#F6F4EE"/>
+</svg>

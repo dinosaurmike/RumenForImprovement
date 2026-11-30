@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrade_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "bigger_belly"
+display_name = "Bigger belly"
+description = "Hold 10 more grass per trip."
+branch = "Belly"
+stat = "belly_size"
+mode = "add"
+amount = 10.0
+base_cost = 20.0
+cost_growth = 1.7
+max_level = 8
+requires = PackedStringArray()
+min_field = 0

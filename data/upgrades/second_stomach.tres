@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrade_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "second_stomach"
+display_name = "Second stomach"
+description = "Goats have four stomachs. Twice the room."
+branch = "Belly"
+stat = "belly_size"
+mode = "multiply"
+amount = 1.0
+base_cost = 72000.0
+cost_growth = 2.5
+max_level = 2
+requires = PackedStringArray("bigger_belly")
+min_field = 1

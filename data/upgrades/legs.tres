@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrade_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "legs"
+display_name = "Longer legs"
+description = "Walk 15% faster."
+branch = "Legs"
+stat = "goat_speed"
+mode = "multiply"
+amount = 0.15
+base_cost = 25.0
+cost_growth = 1.7
+max_level = 5
+requires = PackedStringArray()
+min_field = 0

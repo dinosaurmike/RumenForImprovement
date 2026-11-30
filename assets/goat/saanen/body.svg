@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="168" viewBox="0 -8 224 168">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Fluffy upturned goat tail -->
+    <path d="M53 81 C42 75 34 62 37 52 C40 47 47 51 50 58 C53 53 58 57 58 65 C59 72 57 78 53 81 Z" fill="#E3DBD0" stroke="#2B211B" stroke-width="2.4"/>
+    <path d="M41 56 C43 62 47 68 52 74" fill="none" stroke="#C8BEB0" stroke-width="1.6"/>
+    <!-- Smooth rounded torso -->
+    <path d="M47 88 C47 71 60 64 78 65 C98 66 116 66 134 65 C148 65 156 74 156 89 C156 105 147 118 130 118 L74 118 C56 118 47 106 47 88 Z" fill="#F8F5EE" stroke="#2B211B" stroke-width="2.6"/>
+    <!-- Warm underbelly & flank shading -->
+    <path d="M49 95 C64 102 138 102 154 94 C153 108 144 117 130 117 L74 117 C58 117 50 108 49 95 Z" fill="#DDD4C5"/>
+    <!-- Sunlit back rim highlight -->
+    <path d="M62 67 C85 68 118 68 140 67" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity="0.85"/>
+    <!-- Re-stroke outer torso contour cleanly over shading -->
+    <path d="M47 88 C47 71 60 64 78 65 C98 66 116 66 134 65 C148 65 156 74 156 89 C156 105 147 118 130 118 L74 118 C56 118 47 106 47 88 Z" fill="none" stroke="#2B211B" stroke-width="2.6"/>
+    <!-- Subtle fur tuft details on chest and flank -->
+    <path d="M146 82 Q151 86 147 91 M64 84 Q60 89 65 93" fill="none" stroke="#C8BEB0" stroke-width="1.8"/>
+  </g>
+</svg>

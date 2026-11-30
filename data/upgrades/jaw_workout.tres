@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrade_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "jaw_workout"
+display_name = "Jaw workout"
+description = "Chomping eats 30% faster."
+branch = "Mouth"
+stat = "chomp_mult"
+mode = "add"
+amount = 0.3
+base_cost = 70.0
+cost_growth = 2.0
+max_level = 3
+requires = PackedStringArray("nibbling")
+min_field = 0

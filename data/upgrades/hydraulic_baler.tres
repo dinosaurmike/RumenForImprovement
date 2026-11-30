@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrade_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "hydraulic_baler"
+display_name = "Steam baler press"
+description = "Adds a brass steam boiler and twin flywheels to press cud 24% faster."
+branch = "Troughs"
+stat = "baler_speed"
+mode = "multiply"
+amount = 0.24
+base_cost = 750.0
+cost_growth = 2.2
+max_level = 6
+requires = PackedStringArray("deeper_troughs")
+min_field = 0

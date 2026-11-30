@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="UpgradeData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/upgrade_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+id = "extra_trough"
+display_name = "Extra trough"
+description = "Place another trough on the fence."
+branch = "Troughs"
+stat = "troughs"
+mode = "add"
+amount = 1.0
+base_cost = 600.0
+cost_growth = 3.0
+max_level = 3
+requires = PackedStringArray("another_goat")
+min_field = 0

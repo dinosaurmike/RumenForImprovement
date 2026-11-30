@@ -1,0 +1,160 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="PackedScene" path="res://scenes/goat.tscn" id="2_goat"]
+[ext_resource type="Shader" path="res://shaders/background.gdshader" id="3_bg"]
+[ext_resource type="Script" path="res://scripts/ui.gd" id="4_ui"]
+[ext_resource type="Texture2D" path="res://assets/ui/cud_icon.svg" id="5_cud"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_bg"]
+shader = ExtResource("3_bg")
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_main")
+goat_scene = ExtResource("2_goat")
+
+[node name="BackgroundLayer" type="CanvasLayer" parent="."]
+layer = -1
+
+[node name="Background" type="ColorRect" parent="BackgroundLayer"]
+material = SubResource("ShaderMaterial_bg")
+offset_right = 1280.0
+offset_bottom = 720.0
+mouse_filter = 2
+
+[node name="Camera" type="Camera2D" parent="."]
+
+[node name="Troughs" type="Node2D" parent="."]
+
+[node name="Actors" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="UI" type="CanvasLayer" parent="."]
+process_mode = 3
+layer = 10
+script = ExtResource("4_ui")
+
+[node name="HUDBackdrop" type="ColorRect" parent="UI"]
+offset_right = 1280.0
+offset_bottom = 72.0
+mouse_filter = 2
+color = Color(0.12, 0.19, 0.11, 0.88)
+
+[node name="HUD" type="Control" parent="UI"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+mouse_filter = 2
+
+[node name="CudIcon" type="TextureRect" parent="UI/HUD"]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 12.0
+offset_right = 62.0
+offset_bottom = 58.0
+mouse_filter = 2
+texture = ExtResource("5_cud")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CudLabel" type="Label" parent="UI/HUD"]
+layout_mode = 0
+offset_left = 70.0
+offset_top = 2.0
+offset_right = 300.0
+offset_bottom = 48.0
+theme_override_font_sizes/font_size = 34
+text = "0"
+vertical_alignment = 1
+
+[node name="RateLabel" type="Label" parent="UI/HUD"]
+layout_mode = 0
+offset_left = 72.0
+offset_top = 46.0
+offset_right = 300.0
+offset_bottom = 66.0
+theme_override_font_sizes/font_size = 13
+text = ""
+
+[node name="BellyBar" type="ProgressBar" parent="UI/HUD"]
+layout_mode = 0
+offset_left = 318.0
+offset_top = 16.0
+offset_right = 560.0
+offset_bottom = 27.0
+mouse_filter = 2
+max_value = 1.0
+step = 0.001
+show_percentage = false
+
+[node name="BellyLabel" type="Label" parent="UI/HUD"]
+layout_mode = 0
+offset_left = 318.0
+offset_top = 30.0
+offset_right = 640.0
+offset_bottom = 50.0
+theme_override_font_sizes/font_size = 13
+text = "Belly 0 / 20"
+
+[node name="StatusLabel" type="Label" parent="UI/HUD"]
+layout_mode = 0
+offset_left = 318.0
+offset_top = 50.0
+offset_right = 640.0
+offset_bottom = 68.0
+theme_override_font_sizes/font_size = 11
+text = ""
+
+[node name="FieldNameLabel" type="Label" parent="UI/HUD"]
+layout_mode = 0
+offset_left = 640.0
+offset_top = 4.0
+offset_right = 900.0
+offset_bottom = 30.0
+theme_override_font_sizes/font_size = 18
+text = "Backyard patch"
+horizontal_alignment = 0
+
+[node name="FieldBar" type="ProgressBar" parent="UI/HUD"]
+layout_mode = 0
+offset_left = 640.0
+offset_top = 32.0
+offset_right = 880.0
+offset_bottom = 42.0
+mouse_filter = 2
+max_value = 1.0
+step = 0.001
+show_percentage = false
+
+[node name="FieldPercentLabel" type="Label" parent="UI/HUD"]
+layout_mode = 0
+offset_left = 640.0
+offset_top = 45.0
+offset_right = 900.0
+offset_bottom = 66.0
+theme_override_font_sizes/font_size = 12
+text = "0% cleared"
+horizontal_alignment = 0
+
+[node name="ConditionsLabel" type="Label" parent="UI/HUD"]
+layout_mode = 0
+offset_left = 660.0
+offset_top = 692.0
+offset_right = 1266.0
+offset_bottom = 714.0
+theme_override_font_sizes/font_size = 12
+text = ""
+horizontal_alignment = 2
+
+[node name="ClearedLabel" type="Label" parent="UI/HUD"]
+visible = false
+layout_mode = 0
+offset_left = 240.0
+offset_top = 250.0
+offset_right = 1040.0
+offset_bottom = 330.0
+theme_override_font_sizes/font_size = 46
+text = "Field cleared!"
+horizontal_alignment = 1
+vertical_alignment = 1

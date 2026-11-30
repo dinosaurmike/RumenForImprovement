@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="FieldData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/field_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+field_name = "Riverbank"
+next_field_text = "Lead the herd to the Village edge"
+cols = 180
+rows = 126
+grass_height = 278.0
+weed_coverage = 0.1
+dense_coverage = 0.06
+rocks = 8
+trees = 4
+bushes = 10
+river = true
+flowerbeds = 0
+bunkers = 0
+pond = false
+par_minutes = 22.0
+music_track = 0
+arrival_note = "riverbank"
+random_seed = 23

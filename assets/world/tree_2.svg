@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 160" width="140" height="160">
+  <!-- Clean Lineless Trunk -->
+  <path d="M 58,148 L 63,106 L 77,106 L 82,148 Z" fill="#9E6E4B"/>
+  <path d="M 63,106 L 70,106 L 68,148 L 58,148 Z" fill="#B27F59"/>
+  <!-- Layered Warm-Gold Rounded Canopy -->
+  <circle cx="70" cy="94" r="36" fill="#C9A24B"/>
+  <circle cx="70" cy="72" r="32" fill="#DBB557"/>
+  <circle cx="70" cy="51" r="26" fill="#E8C668"/>
+  <ellipse cx="66" cy="39" rx="16" ry="11" fill="#F2D479"/>
+</svg>

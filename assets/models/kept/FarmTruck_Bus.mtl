@@ -1,0 +1,13 @@
+# Farm Truck Recolor of SchoolBus
+newmtl Bumper
+Kd 0.22 0.24 0.26
+newmtl Details
+Kd 0.88 0.80 0.62
+newmtl Lights
+Kd 0.96 0.82 0.32
+newmtl Wheel
+Kd 0.12 0.12 0.14
+newmtl Windows
+Kd 0.45 0.68 0.82
+newmtl Yellow
+Kd 0.64 0.16 0.12
