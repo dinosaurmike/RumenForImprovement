@@ -1,8 +1,16 @@
-# Godot's cache folder. It is rebuilt automatically, never commit it.
+# Godot's cache folder. Rebuilt automatically on project open.
 .godot/
 
-# Compiled web export artifacts
+# Compiled web export and heavy itch staging captures
 build/web/
+build/itch_media/
 
-# Large external reference asset packs (~932 MB)
+# External 3D reference asset packs and unused 3D model experiments
 reference/
+assets/models/
+
+# Local verification scratch files
+test_verify_*
+*.import
+!assets/**/*.import
+!icon.svg.import
